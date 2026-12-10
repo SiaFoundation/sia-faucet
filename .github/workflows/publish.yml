@@ -12,7 +12,7 @@ on:
 
 jobs:
   docker:
-    runs-on: tenki-standard-medium-4c-8g
+    runs-on: luxor-ubuntu-medium-4c-8g
     permissions:
       contents: read
       packages: write

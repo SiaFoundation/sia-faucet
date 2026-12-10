@@ -19,11 +19,11 @@ jobs:
     strategy:
       matrix:
         include:
-          - runner: tenki-standard-medium-4c-8g
+          - runner: luxor-ubuntu-medium-4c-8g
             os: linux
             arch: amd64
             build-args: -tags='netgo timetzdata' -trimpath -a -ldflags '-s -w -linkmode external -extldflags "-static"'
-          - runner: tenki-standard-medium-4c-8g
+          - runner: luxor-ubuntu-medium-4c-8g
             os: linux
             arch: arm64
             build-args: -tags='netgo timetzdata' -trimpath -a -ldflags '-s -w -linkmode external -extldflags "-static"'
@@ -137,7 +137,7 @@ jobs:
           if-no-files-found: error
   release:
     needs: [build]
-    runs-on: tenki-standard-medium-4c-8g
+    runs-on: luxor-ubuntu-medium-4c-8g
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
