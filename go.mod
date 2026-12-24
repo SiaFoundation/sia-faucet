@@ -3,10 +3,10 @@ module go.sia.tech/faucet // v0.1.0
 go 1.26.0
 
 require (
-	github.com/mattn/go-sqlite3 v1.14.53
-	go.sia.tech/core v0.22.0
-	go.sia.tech/coreutils v0.25.5
-	go.sia.tech/jape v0.14.4
+	github.com/mattn/go-sqlite3 v1.14.55
+	go.sia.tech/core v0.22.2
+	go.sia.tech/coreutils v0.25.7
+	go.sia.tech/jape v0.14.5
 	go.uber.org/zap v1.28.0
 	lukechampine.com/flagg v1.1.1
 	lukechampine.com/frand v1.5.1
@@ -14,24 +14,24 @@ require (
 
 require (
 	github.com/bytedance/gopkg v0.1.4 // indirect
-	github.com/bytedance/sonic v1.15.4 // indirect
-	github.com/bytedance/sonic/loader v0.5.2 // indirect
+	github.com/bytedance/sonic v1.16.0 // indirect
+	github.com/bytedance/sonic/loader v0.5.3 // indirect
 	github.com/cloudwego/base64x v0.1.7 // indirect
 	github.com/dunglas/httpsfv v1.1.1 // indirect
 	github.com/julienschmidt/httprouter v1.3.0 // indirect
-	github.com/klauspost/compress v1.20.1 // indirect
+	github.com/klauspost/compress v1.20.5 // indirect
 	github.com/klauspost/cpuid/v2 v2.4.0 // indirect
 	github.com/quic-go/qpack v0.6.0 // indirect
 	github.com/quic-go/quic-go v0.66.1-0.20261206062329-6b89a2d7a583 // indirect
 	github.com/quic-go/webtransport-go v0.14.0 // indirect
 	github.com/twitchyliquid64/golang-asm v0.15.1 // indirect
-	go.etcd.io/bbolt v1.5.0 // indirect
-	go.sia.tech/mux v1.5.5 // indirect
+	go.etcd.io/bbolt v1.5.1 // indirect
+	go.sia.tech/mux v1.6.0 // indirect
 	go.uber.org/multierr v1.11.0 // indirect
 	golang.org/x/arch v0.30.0 // indirect
-	golang.org/x/crypto v0.59.0 // indirect
-	golang.org/x/net v0.63.0 // indirect
-	golang.org/x/sys v0.50.0 // indirect
-	golang.org/x/text v0.44.0 // indirect
-	golang.org/x/tools v0.53.0 // indirect
+	golang.org/x/crypto v0.61.0 // indirect
+	golang.org/x/net v0.65.0 // indirect
+	golang.org/x/sys v0.51.0 // indirect
+	golang.org/x/text v0.45.0 // indirect
+	golang.org/x/tools v0.54.0 // indirect
 )
